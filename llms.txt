@@ -1,10 +1,16 @@
 # Capitum
 
-> Uafhængig værdiansættelse af virksomheder, efterprøvning og finansielle instrumenter. Capitum sætter tal på usikkerheden og viser, hvad der kan mindske den. Capitum er Morten Christensen, selvstændig rådgiver inden for M&A siden 2016, med adresse i Sønderborg, Danmark. Rapporter skrives på dansk eller engelsk.
+> Uafhængig værdiansættelse af virksomheder, også når pengestrømmene er usikre. Capitum udarbejder også materialet, når du skal rejse kapital, købe eller sælge. Capitum er Morten Christensen, selvstændig rådgiver inden for M&A siden 2016, med adresse i Sønderborg, Danmark. Rapporter og materiale skrives på dansk eller engelsk.
 
-## Opgaver
+## Ydelser
 
-- [Værdiansættelse af virksomhed: uafhængig og dokumenteret](https://capitum.dk/vaerdiansaettelse/): Uafhængig værdiansættelse af virksomheder med usikre pengestrømme: startups, biotek og virksomheder i vanskeligheder. Værdi, interval og dokumentation.
+- [Værdiansættelse af virksomhed: uafhængig og dokumenteret](https://capitum.dk/vaerdiansaettelse/): Uafhængig værdiansættelse af virksomheder i stabil drift ved salg, køb, generationsskifte og ejerskifte. Værdi, værdiinterval og metode forrest i rapporten.
+- [Værdiansættelse af startups og usikre pengestrømme](https://capitum.dk/vaerdiansaettelse-af-startups/): Værdiansættelse af startups, udviklingsselskaber og virksomheder i vanskeligheder med sandsynlighedsvægtede scenarier. Værdi, interval og dokumentation.
+- [Salgspræsentation, information memorandum og investormateriale](https://capitum.dk/salgspraesentation-og-investormateriale/): Salgspræsentationer og information memoranda (IM), der sælger virksomheden over for køberen og holder til en due diligence. Også investormateriale og modeller.
+- [Finansielle beregninger: second opinion, warrants og KID](https://capitum.dk/finansielle-beregninger/): Second opinion på modeller og værdiansættelser, warrants, earn-outs og konvertible lån, nedskrivningstest, pre- og post-money og Key Information Documents.
+
+## Andre opgaver
+
 - [Efterprøvning og second opinion på værdiansættelser](https://capitum.dk/efterproevning/): Uafhængig efterprøvning af finansielle modeller, værdiansættelser og opgørelser, før modparten gør det. Hvert tal følges til kilden og regnes efter.
 - [Værdiansættelse af warrants, earn-outs og optioner](https://capitum.dk/finansielle-instrumenter/): Warrants, earn-outs, konvertible lån og købs- og salgsretter prissat med optionsmodeller. Også afdækning med swaps, optioner og futures.
 - [Key Information Documents (PRIIP KID) og peer-analyse](https://capitum.dk/kid/): Udarbejdelse af KID med risikoindikator, afkastscenarier og omkostninger, og peer-analyse af alternative investeringsfonde på tværs af 662 danske KID'er.
@@ -13,27 +19,43 @@
 
 - [Værdiansættelse af biotek, startups og udviklingsselskaber](https://capitum.dk/udviklingsselskaber/): Værdiansættelse, warrants og efterprøvning for biotek, medtech, defence tech og teknologi, hvor værdien ligger i det, der endnu ikke er bevist.
 - [Efterprøvning og værdiansættelse for kapitalfonde](https://capitum.dk/kapitalfonde/): For kapitalfonde, venture- og investeringsselskaber: uafhængig efterprøvning før en beslutning, instrumenter i kapitalstrukturen, nedskrivningstest og KID.
-- [Uafhængige beregninger for advokater, banker og rådgivere](https://capitum.dk/raadgivere/): Uafhængige beregninger til ejeraftaler, transaktioner, tvister og virksomheder i vanskeligheder: earn-outs, købs- og salgsretter og værdien af en ejerandel.
+- [Underleverandør til M&A-rådgivere, revisorer og advokater](https://capitum.dk/raadgivere/): Capitum er underleverandør til M&A-rådgivere, revisorer, advokater og banker: værdiansættelser, salgsmateriale og uafhængige beregninger til klienter og sager.
+
+## Fakta
+
+- Capitum er Morten Christensen, cand.merc. og MBA, selvstændig rådgiver inden for M&A siden 2016. Før det ti år som økonomichef, finanschef og CFO i private virksomheder.
+- Mere end 200 værdiansættelser siden 2016 for startups, små, mellemstore og store virksomheder i Danmark og udlandet samt investeringsselskaber.
+- Opgaverne spænder fra den mindre virksomhed, der skal sælges, til biotekselskaber med flere mulige udfald.
+- En værdiansættelsesrapport har konklusionen forrest (værdi, værdiinterval og metode) og dokumentationen i bilag: forudsætninger med kilde, modtaget materiale og beregning.
+- Capitum skriver og opbygger salgspræsentationer og information memoranda (IM), der er sælgende og objektive på samme tid, samt investorpræsentationer og finansielle modeller, og styrer datarum under due diligence.
+- Capitum arbejder både direkte for virksomheder og som underleverandør til rådgivere: M&A-rådgivere, revisorer, advokater, banker og investeringsselskaber.
+- Prisoverslag senest dagen efter den første samtale. Prisen aftales, før arbejdet begynder.
+- En værdiansættelse af en virksomhed i almindelig drift kan typisk leveres inden for en uge, når materialet er modtaget.
+- Rapporter og materiale skrives på dansk eller engelsk.
+- Uafhængighed, diskretion og fortrolighed: intet går videre uden kundens accept.
 
 ## Om Capitum
 
-- [Metode: erfaring og regnekraft](https://capitum.dk/metode/): Erfaring kombineret med AI-drevet research og analysekraft: sagen forstås først, alt materiale gennemgås, hvert tal følges til kilden og kontrolleres to gange.
+- [Metode: forståelsen først og en kilde til hvert tal](https://capitum.dk/metode/): Sådan arbejder Capitum: baggrunden forstås først, hvert tal følges til sin kilde, og hver forudsætning får et argument, så der er mindst muligt at anfægte.
 - [Om Capitum](https://capitum.dk/om-capitum/): Capitum er Morten Christensen: selvstændig rådgiver inden for M&A siden 2016, cand.merc., MBA og ti år som økonomichef, finanschef og CFO.
-- [Kontakt Capitum](https://capitum.dk/kontakt/): Beskriv problemet på fem linjer. Ring +45 21 30 27 22 eller skriv til morten@capitum.dk. Uforpligtende og fortroligt.
+- [Kontakt Capitum](https://capitum.dk/kontakt/): Fortæl på fem linjer, hvad du står over for. Ring +45 21 30 27 22 eller skriv til morten@capitum.dk. Uforpligtende og fortroligt.
 
 ## English
 
-- [Independent valuation, review and financial instruments](https://capitum.dk/en/): Independent business valuation, independent review and financial instruments. Capitum puts numbers on uncertainty and shows what can reduce it.
-- [Independent business valuation, fully documented](https://capitum.dk/en/valuation/): Independent valuation of companies with uncertain cash flows: startups, biotech and companies in distress. A value, a range and full documentation.
+- [Independent business and startup valuation](https://capitum.dk/en/): Independent business valuation, also when the cash flows are uncertain. Capitum also prepares the material when you raise capital, buy or sell.
+- [Independent business valuation, fully documented](https://capitum.dk/en/valuation/): Independent valuation of established companies for a sale, an acquisition or a succession. Value, value range and method up front in the report.
+- [Valuation of startups and uncertain cash flows](https://capitum.dk/en/startup-valuation/): Valuation of startups, development-stage companies and companies in distress using probability-weighted scenarios. A value, a range and full documentation.
+- [Sales presentation, information memorandum, investor material](https://capitum.dk/en/sales-and-investor-material/): Sales presentations and information memoranda (IM) that sell the company to the buyer and hold up in due diligence. Also investor material and models.
+- [Financial calculations: second opinion, warrants and KIDs](https://capitum.dk/en/financial-calculations/): Second opinions on models and valuations, warrants, earn-outs and convertible loans, impairment tests, pre- and post-money and Key Information Documents.
 - [Independent review and second opinion on valuations](https://capitum.dk/en/independent-review/): Independent review of financial models, valuations and calculations before the counterparty does it. Every number is traced to its source and recalculated.
 - [Valuation of warrants, earn-outs and options](https://capitum.dk/en/financial-instruments/): Warrants, earn-outs, convertible loans and put and call options priced with option models. Also hedging with swaps, options and futures.
 - [Key Information Documents (PRIIPs KID) and peer analysis](https://capitum.dk/en/key-information-documents/): Preparation of KIDs with risk indicator, performance scenarios and costs, and peer analysis of alternative investment funds across 662 Danish KIDs.
-- [Method: experience and computing power](https://capitum.dk/en/method/): Experience combined with AI-driven research and analytical power: the case is understood first, all material is read, and every number is checked twice.
+- [Method: understanding first, a source for every number](https://capitum.dk/en/method/): How Capitum works: the background is understood first, every number is traced to its source and every assumption is argued, leaving little to challenge.
 - [About Capitum](https://capitum.dk/en/about/): Capitum is Morten Christensen: independent M&A advisor since 2016, MSc, MBA and ten years as finance manager, head of finance and CFO.
-- [Contact Capitum](https://capitum.dk/en/contact/): Describe the problem in five lines. Call +45 21 30 27 22 or write to morten@capitum.dk. No obligation, and in confidence.
+- [Contact Capitum](https://capitum.dk/en/contact/): Tell me in five lines what you are facing. Call +45 21 30 27 22 or write to morten@capitum.dk. No obligation, and in confidence.
 - [Valuation of biotech and development-stage companies](https://capitum.dk/en/development-stage-companies/): Valuation, warrants and independent review for biotech, medtech, defense tech and technology, where the value lies in what has not yet been proven.
 - [Independent review and valuation for private equity](https://capitum.dk/en/private-equity/): For private equity, venture and investment companies: independent review before a decision, instruments in the capital structure, impairment tests and KIDs.
-- [Independent calculations for lawyers, banks and advisors](https://capitum.dk/en/advisors/): Independent calculations for shareholder agreements, transactions, disputes and companies in distress: earn-outs, put and call options and the value of a stake.
+- [Subcontractor to M&A advisors, accountants and lawyers](https://capitum.dk/en/advisors/): Capitum is a subcontractor to M&A advisors, accountants, lawyers and banks: valuations, sales material and independent calculations for clients and cases.
 
 ## Kontakt
 
